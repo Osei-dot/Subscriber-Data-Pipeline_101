@@ -1,0 +1,202 @@
+[2025-09-13 17:33:48,642] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-13 17:33:48,675] main Loading cademycode_students into a dataframe students_df
+[2025-09-13 17:33:48,707] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-13 17:33:48,730] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-13 17:33:48,757] main Clossing the Database after injecting data from the 3 tables
+[2025-09-13 17:33:48,817] main Executing final Cleaning function on dataFrame
+[2025-09-13 17:33:48,818] main Starting Final Cleaning
+[2025-09-13 17:33:48,828] main Data types changed sucessful
+[2025-09-13 17:33:48,829] main Columns Data type changed
+[2025-09-13 17:33:48,871] main contact info processing completed
+[2025-09-13 17:33:48,872] main special characters removed from contact info
+[2025-09-13 17:33:48,874] main Missing values filled with 0
+[2025-09-13 17:33:48,943] main Connecting to cleanedData.db
+[2025-09-13 18:22:18,997] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-13 18:22:19,068] main Successful Update
+[2025-09-13 18:22:27,562] main Creates cademycode_courses table in cleanedData.db
+[2025-09-13 18:22:31,359] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-13 18:22:31,374] main Successful Update
+[2025-09-13 18:22:32,386] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-13 18:22:33,288] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-13 18:22:33,304] main Successful Update
+[2025-09-13 18:22:34,557] main successfully querried cleaned data from the db
+[2025-09-13 18:22:40,740] main CleanedData.db closes
+[2025-09-13 18:22:43,595] main Data successfully written to a CSV_FILE
+[2025-09-13 18:22:44,870] main We are at the end
+[2025-09-13 18:28:02,912] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-13 18:28:55,939] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-13 18:28:55,980] main Loading cademycode_students into a dataframe students_df
+[2025-09-13 18:28:56,031] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-13 18:28:56,054] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-13 18:28:56,076] main Clossing the Database after injecting data from the 3 tables
+[2025-09-13 18:28:56,131] main Executing final Cleaning function on dataFrame
+[2025-09-13 18:28:56,132] main Starting Final Cleaning
+[2025-09-13 18:28:56,143] main Data types changed sucessful
+[2025-09-13 18:28:56,144] main Columns Data type changed
+[2025-09-13 18:28:56,221] main contact info processing completed
+[2025-09-13 18:28:56,222] main special characters removed from contact info
+[2025-09-13 18:28:56,225] main Missing values filled with 0
+[2025-09-13 18:28:56,296] main Connecting to cleanedData.db
+[2025-09-13 18:28:56,322] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-13 18:28:56,350] main Successful Update
+[2025-09-13 18:28:56,359] main Creates cademycode_courses table in cleanedData.db
+[2025-09-13 18:28:56,367] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-13 18:28:56,383] main Successful Update
+[2025-09-13 18:28:56,389] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-13 18:28:56,399] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-13 18:28:56,413] main Successful Update
+[2025-09-13 18:28:56,445] main successfully querried cleaned data from the db
+[2025-09-13 18:28:56,452] main CleanedData.db closes
+[2025-09-13 18:28:56,512] main Data successfully written to a CSV_FILE
+[2025-09-13 18:28:56,523] main We are at the end
+[2025-09-13 18:53:26,537] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-13 18:53:26,584] main Loading cademycode_students into a dataframe students_df
+[2025-09-13 18:53:26,622] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-13 18:53:26,674] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-13 18:53:26,716] main Clossing the Database after injecting data from the 3 tables
+[2025-09-13 18:53:26,846] main Executing final Cleaning function on dataFrame
+[2025-09-13 18:53:26,846] main Starting Final Cleaning
+[2025-09-13 18:53:26,852] main Data types changed sucessful
+[2025-09-13 18:53:26,852] main Columns Data type changed
+[2025-09-13 18:53:26,888] main contact info processing completed
+[2025-09-13 18:53:26,889] main special characters removed from contact info
+[2025-09-13 18:53:26,892] main Missing values filled with 0
+[2025-09-13 18:53:27,004] main Connecting to cleanedData.db
+[2025-09-13 18:53:27,103] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-13 18:53:27,151] main Successful Update
+[2025-09-13 18:53:27,173] main Creates cademycode_courses table in cleanedData.db
+[2025-09-13 18:53:27,200] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-13 18:53:27,219] main Successful Update
+[2025-09-13 18:53:27,248] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-13 18:53:27,274] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-13 18:53:27,290] main Successful Update
+[2025-09-13 18:53:27,334] main successfully querried cleaned data from the db
+[2025-09-13 18:53:27,349] main CleanedData.db closes
+[2025-09-13 18:53:27,462] main Data successfully written to a CSV_FILE
+[2025-09-13 18:53:27,484] main We are at the end
+[2025-09-14 01:26:21,523] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 01:26:21,572] main Loading cademycode_students into a dataframe students_df
+[2025-09-14 01:26:21,645] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-14 01:26:21,698] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-14 01:26:21,747] main Clossing the Database after injecting data from the 3 tables
+[2025-09-14 01:26:21,876] main Executing final Cleaning function on dataFrame
+[2025-09-14 01:26:21,876] main Starting Final Cleaning
+[2025-09-14 01:26:21,882] main Data types changed sucessful
+[2025-09-14 01:26:21,882] main Columns Data type changed
+[2025-09-14 01:26:21,914] main contact info processing completed
+[2025-09-14 01:26:21,914] main special characters removed from contact info
+[2025-09-14 01:26:21,921] main Missing values filled with 0
+[2025-09-14 01:26:22,047] main Connecting to cleanedData.db
+[2025-09-14 01:26:22,117] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-14 01:26:22,150] main Successful Update
+[2025-09-14 01:26:22,158] main Creates cademycode_courses table in cleanedData.db
+[2025-09-14 01:26:22,192] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-14 01:26:22,202] main Successful Update
+[2025-09-14 01:26:22,220] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-14 01:26:22,245] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-14 01:26:22,256] main Successful Update
+[2025-09-14 01:26:22,301] main successfully querried cleaned data from the db
+[2025-09-14 01:26:22,328] main CleanedData.db closes
+[2025-09-14 01:26:22,440] main Data successfully written to a CSV_FILE
+[2025-09-14 01:26:22,462] main We are at the end
+[2025-09-14 01:29:29,612] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 01:29:29,692] main Loading cademycode_students into a dataframe students_df
+[2025-09-14 01:29:29,749] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-14 01:29:29,797] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-14 01:29:29,843] main Clossing the Database after injecting data from the 3 tables
+[2025-09-14 01:29:29,971] main Executing final Cleaning function on dataFrame
+[2025-09-14 01:29:29,971] main Starting Final Cleaning
+[2025-09-14 01:29:29,979] main Data types changed sucessful
+[2025-09-14 01:29:29,979] main Columns Data type changed
+[2025-09-14 01:29:30,005] main contact info processing completed
+[2025-09-14 01:29:30,005] main special characters removed from contact info
+[2025-09-14 01:29:30,012] main Missing values filled with 0
+[2025-09-14 01:29:30,126] main Connecting to cleanedData.db
+[2025-09-14 01:29:30,194] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-14 01:29:30,222] main Successful Update
+[2025-09-14 01:29:30,244] main Creates cademycode_courses table in cleanedData.db
+[2025-09-14 01:29:30,269] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-14 01:29:30,280] main Successful Update
+[2025-09-14 01:29:30,305] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-14 01:29:30,332] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-14 01:29:30,344] main Successful Update
+[2025-09-14 01:29:30,394] main successfully querried cleaned data from the db
+[2025-09-14 01:29:30,419] main CleanedData.db closes
+[2025-09-14 01:29:30,509] main Data successfully written to a CSV_FILE
+[2025-09-14 01:29:30,549] main We are at the end
+[2025-09-14 09:30:28,898] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 09:30:28,951] main Loading cademycode_students into a dataframe students_df
+[2025-09-14 09:30:29,021] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-14 09:30:29,069] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-14 09:30:29,117] main Clossing the Database after injecting data from the 3 tables
+[2025-09-14 09:30:29,241] main Executing final Cleaning function on dataFrame
+[2025-09-14 09:30:29,243] main Starting Final Cleaning
+[2025-09-14 09:30:29,252] main Data types changed sucessful
+[2025-09-14 09:30:29,252] main Columns Data type changed
+[2025-09-14 09:30:29,320] main contact info processing completed
+[2025-09-14 09:30:29,320] main special characters removed from contact info
+[2025-09-14 09:30:29,326] main Missing values filled with 0
+[2025-09-14 09:30:29,456] main Connecting to cleanedData.db
+[2025-09-14 09:30:29,525] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-14 09:30:29,553] main Successful Update
+[2025-09-14 09:30:29,575] main Creates cademycode_courses table in cleanedData.db
+[2025-09-14 09:30:29,606] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-14 09:30:29,619] main Successful Update
+[2025-09-14 09:30:29,639] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-14 09:30:29,663] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-14 09:30:29,674] main Successful Update
+[2025-09-14 09:30:29,721] main successfully querried cleaned data from the db
+[2025-09-14 09:30:29,748] main CleanedData.db closes
+[2025-09-14 09:30:29,876] main Data successfully written to a CSV_FILE
+[2025-09-14 09:30:29,901] main We are at the end
+[2025-09-14 11:04:56,828] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 11:04:56,860] main Loading cademycode_students into a dataframe students_df
+[2025-09-14 11:04:56,917] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-14 11:04:56,950] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-14 11:04:56,974] main Clossing the Database after injecting data from the 3 tables
+[2025-09-14 11:04:57,035] main Executing final Cleaning function on dataFrame
+[2025-09-14 11:04:57,035] main Starting Final Cleaning
+[2025-09-14 11:04:57,049] main Data types changed sucessful
+[2025-09-14 11:04:57,049] main Columns Data type changed
+[2025-09-14 11:04:57,095] main contact info processing completed
+[2025-09-14 11:04:57,095] main special characters removed from contact info
+[2025-09-14 11:04:57,101] main Missing values filled with 0
+[2025-09-14 11:04:57,205] main Connecting to cleanedData.db
+[2025-09-14 11:04:57,228] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-14 11:04:57,255] main Successful Update
+[2025-09-14 11:04:57,267] main Creates cademycode_courses table in cleanedData.db
+[2025-09-14 11:04:57,277] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-14 11:04:57,291] main Successful Update
+[2025-09-14 11:04:57,295] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-14 11:04:57,307] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-14 11:04:57,322] main Successful Update
+[2025-09-14 11:04:57,350] main successfully querried cleaned data from the db
+[2025-09-14 11:04:57,360] main CleanedData.db closes
+[2025-09-14 11:04:57,424] main Data successfully written to a CSV_FILE
+[2025-09-14 11:04:57,439] main We are at the end
+[2025-09-14 11:49:21,547] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 12:16:43,552] main Connecting to the cademycode.db for Data Ingestion
+[2025-09-14 12:16:43,582] main Loading cademycode_students into a dataframe students_df
+[2025-09-14 12:16:43,653] main Loading cademycode_courses into a dataframe courses_df
+[2025-09-14 12:16:43,680] main Loading cademycode_student_jobs into a dataframe jobs_df
+[2025-09-14 12:16:43,703] main Clossing the Database after injecting data from the 3 tables
+[2025-09-14 12:16:43,760] main Executing final Cleaning function on dataFrame
+[2025-09-14 12:16:43,761] main Starting Final Cleaning
+[2025-09-14 12:16:43,772] main Data types changed sucessful
+[2025-09-14 12:16:43,773] main Columns Data type changed
+[2025-09-14 12:16:43,818] main contact info processing completed
+[2025-09-14 12:16:43,819] main special characters removed from contact info
+[2025-09-14 12:16:43,822] main Missing values filled with 0
+[2025-09-14 12:16:43,896] main Connecting to cleanedData.db
+[2025-09-14 12:16:43,925] main Replaces the data in cademycode_students table with cleaned students_df
+[2025-09-14 12:16:43,966] main Successful Update
+[2025-09-14 12:16:43,972] main Creates cademycode_courses table in cleanedData.db
+[2025-09-14 12:16:43,982] main Replaces the data in cademycode_courses table with Cleaned_courses_df
+[2025-09-14 12:16:43,997] main Successful Update
+[2025-09-14 12:16:44,004] main Creates cademycode_student_jobs table in cleanedData.db
+[2025-09-14 12:16:44,014] main Replaces the data in  cademycode_student_jobs table with Cleaned_jobs_df
+[2025-09-14 12:16:44,031] main Successful Update
+[2025-09-14 12:16:44,061] main successfully querried cleaned data from the db
+[2025-09-14 12:16:44,073] main CleanedData.db closes
+[2025-09-14 12:16:44,139] main Data successfully written to a CSV_FILE
+[2025-09-14 12:16:44,155] main We are at the end
